@@ -8,7 +8,7 @@ Linux/OS X
     `git clone https://github.com/librae8226/nuttx-git.git`  
     `git checkout -b colibri-wip origin/colibri-wip`  
 2. Install toolchain from https://launchpad.net/gcc-arm-embedded/, and enable it in your environment.  
-   Then you should be able to see arm-none-eabi-*.  
+   Then you should be able to see `arm-none-eabi-*`.  
 3. Install kconfig-frontends, may be called something like `kconfig-mconf`.  
    This is quite straight forward for a *nix guy.  
     Details:  
@@ -25,11 +25,11 @@ Linux/OS X
    After installed, you'll be able to see `JLinkExe` executable in your environment.  
 8. To login to the shell, you may choose to use either telnet or usb (on board usb <-> serial).  
     Via telnet:  
-        `username: root`
-        `password: nuttx`
-    Via usb:
+        `username: root`  
+        `password: nuttx`  
+    Via usb:  
         You may need to install ch340 usb to serial driver, here's a reference for OS X:  
-        http://www.seeedstudio.com/wiki/USB_To_Uart_5V
+        http://www.seeedstudio.com/wiki/USB_To_Uart_5V  
         For Linux, it may be easier.  
 
 Windows
