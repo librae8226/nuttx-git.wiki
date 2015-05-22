@@ -1,2 +1,30 @@
 NuttX Port for Colibri
 ======================
+
+Linux/OS X
+----------
+
+1. Clone the repository and switch to `colibri-wip` branch.
+    `git clone https://github.com/librae8226/nuttx-git.git`
+    `git checkout -b colibri-wip origin/colibri-wip`
+2. Install toolchain from https://launchpad.net/gcc-arm-embedded/, and enable it in your environment.
+   Then you should be able to see arm-none-eabi-*.
+3. Install kconfig-frontends, may be called something like `kconfig-mconf`.
+   This is quite straight forward for a *nix guy.
+    Details:
+    https://github.com/librae8226/nuttx-git/blob/master/nuttx/README.txt
+    - NuttX Configuration Tool
+4. Setup the default config for building Colibri.
+    `cd nuttx/tools`
+    `./configure.sh ./configure.sh colibri/netnsh`
+5. Switch back to `nuttx/` and build.
+    `make`
+6. Once finished, you can see a `nuttx.bin` in `nuttx/` directory.
+7. To upload the binary, we may use jlink tools, since Colibri has a builtin JLink-OB (on the board).
+   Downlaod `J-Link Commander` tool on https://www.segger.com/jlink-software.html. Both Linux and OS X tools are provided up there.
+   After installed, you'll be able to see `JLinkExe` executable in your environment.
+
+Windows
+-------
+
+Not supported.
