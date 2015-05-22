@@ -1,7 +1,7 @@
 NuttX Port for Colibri
 ======================
 
-Colibri is a board with STM32F107VCT6.  
+Colibri is a board with STM32F107VCT6 and an on board Ethernet PHY.  
 http://goo.gl/F9Gs24
 
 Linux/OS X
