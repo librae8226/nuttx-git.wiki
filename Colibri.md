@@ -23,6 +23,14 @@ Linux/OS X
 7. To upload the binary, we may use jlink tools, since Colibri has a builtin JLink-OB (on the board).  
    Downlaod `J-Link Commander` tool on https://www.segger.com/jlink-software.html. Both Linux and OS X tools are provided up there.  
    After installed, you'll be able to see `JLinkExe` executable in your environment.  
+8. To login to the shell, you may choose to use either telnet or usb (on board usb <-> serial).  
+    Via telnet:  
+        `username: root`
+        `password: nuttx`
+    Via usb:
+        You may need to install ch340 usb to serial driver, here's a reference for OS X:  
+        http://www.seeedstudio.com/wiki/USB_To_Uart_5V
+        For Linux, it may be easier.  
 
 Windows
 -------
